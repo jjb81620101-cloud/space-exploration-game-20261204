@@ -1,0 +1,1 @@
+{"name":"starlane-cartographer","private":true,"scripts":{"serve":"node serve.ts","test":"node --test tests/logic.test.mjs"},"type":"module"}
